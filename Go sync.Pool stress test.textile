@@ -4,13 +4,13 @@ package main
 
 import (
 	"fmt"
-	_ "runtime"
+	"runtime"
 	. "sync"
 	"time"
 )
 
 func main() {
-	//runtime.GOMAXPROCS(runtime.NumCPU())
+	runtime.GOMAXPROCS(runtime.NumCPU())
 	//p := Pool{}
 	TestPoolStress()
 	time.Sleep(time.Second)
