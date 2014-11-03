@@ -1,3 +1,4 @@
+看了下Go1.3里的Pool实现，让我想起Java里边的Fork Join：每个线程维护自己的队列，当本线程队列没有任务时候，去别的队列获取。put和get没有任何顺序保证，都是任意存取。下面是个简单的测试例子，运行结果： a  d  c  b
 package main
 
 import (
